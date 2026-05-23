@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Phishing Categories</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+            background:#0f172a;
+            color:white;
+        }
+
+        /* NAVIGATION */
+
+        nav{
+            background:#020617;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:20px;
+            font-weight:bold;
+            font-size:18px;
+        }
+
+        nav a:hover{
+            color:#38bdf8;
+        }
+
+        /* HEADER */
+
+        .header{
+            text-align:center;
+            padding:60px 20px;
+        }
+
+        .header h1{
+            color:#38bdf8;
+            font-size:45px;
+        }
+
+        .header p{
+            max-width:700px;
+            margin:auto;
+            font-size:20px;
+            line-height:1.8;
+        }
+
+        /* CARD SECTION */
+
+        .container{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:30px;
+            padding:40px 20px;
+        }
+
+        .card{
+            background:#1e293b;
+            border:2px solid #38bdf8;
+            border-radius:15px;
+            width:320px;
+            padding:25px;
+            box-shadow:0px 0px 15px rgba(56,189,248,0.4);
+        }
+
+        .card h2{
+            color:#facc15;
+        }
+
+        .card p{
+            line-height:1.7;
+        }
+
+        .example{
+            color:#93c5fd;
+            margin-top:15px;
+        }
+
+        .flags{
+            color:#fca5a5;
+            margin-top:15px;
+        }
+
+        footer{
+            background:#020617;
+            text-align:center;
+            padding:25px;
+            margin-top:40px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="example.html">Examples</a>
+
+        <a href="quiz.html">Quiz</a>
+
+        <a href="tips.html">Tips</a>
+
+    </nav>
+
+    <!-- HEADER -->
+
+    <section class="header">
+
+        <h1>🎣 Types of Phishing Attacks</h1>
+
+        <p>
+            Learn the major phishing techniques used by cybercriminals
+            and how to identify suspicious activities online.
+        </p>
+
+    </section>
+
+    <!-- CARD CONTAINER -->
+
+    <div class="container">
+
+        <!-- EMAIL PHISHING -->
+
+        <div class="card">
+
+            <h2>📧 Email Phishing</h2>
+
+            <p>
+                Attackers send fake emails pretending to be trusted organizations.
+            </p>
+
+            <p class="example">
+                Example:
+                "Your bank account will be suspended. Verify now."
+            </p>
+
+            <p class="flags">
+                Red Flags:
+                Urgent language, suspicious links, fake sender.
+            </p>
+
+        </div>
+
+        <!-- SPEAR PHISHING -->
+
+        <div class="card">
+
+            <h2>🎯 Spear Phishing</h2>
+
+            <p>
+                A targeted phishing attack aimed at a specific individual.
+            </p>
+
+            <p class="example">
+                Example:
+                "Hello John, review the attached payroll document."
+            </p>
+
+            <p class="flags">
+                Red Flags:
+                Personalized message, suspicious attachment.
+            </p>
+
+        </div>
+
+        <!-- WHALING -->
+
+        <div class="card">
+
+            <h2>🐋 Whaling</h2>
+
+            <p>
+                Phishing attacks targeting executives or high-profile people.
+            </p>
+
+            <p class="example">
+                Example:
+                "Urgent wire transfer needed for confidential acquisition."
+            </p>
+
+            <p class="flags">
+                Red Flags:
+                Executive impersonation, financial urgency.
+            </p>
+
+        </div>
+
+        <!-- VISHING -->
+
+        <div class="card">
+
+            <h2>📞 Vishing</h2>
+
+            <p>
+                Voice phishing using phone calls or voice messages.
+            </p>
+
+            <p class="example">
+                Example:
+                "Your bank account is compromised. Provide your OTP now."
+            </p>
+
+            <p class="flags">
+                Red Flags:
+                Pressure, threats, requests for sensitive information.
+            </p>
+
+        </div>
+
+        <!-- SMISHING -->
+
+        <div class="card">
+
+            <h2>💬 Smishing</h2>
+
+            <p>
+                Phishing attacks sent through SMS or messaging apps.
+            </p>
+
+            <p class="example">
+                Example:
+                "Click here to claim free airtime."
+            </p>
+
+            <p class="flags">
+                Red Flags:
+                Shortened links, fake rewards, urgency.
+            </p>
+
+        </div>
+
+        <!-- BEC -->
+
+        <div class="card">
+
+            <h2>🏢 Business Email Compromise</h2>
+
+            <p>
+                Attackers impersonate company staff to steal money or data.
+            </p>
+
+            <p class="example">
+                Example:
+                "Update supplier banking details immediately."
+            </p>
+
+            <p class="flags">
+                Red Flags:
+                Unusual payment requests, changed banking details.
+            </p>
+
+        </div>
+
+        <!-- FAKE WEBSITES -->
+
+        <div class="card">
+
+            <h2>🌐 Fake Websites</h2>
+
+            <p>
+                Fake login pages designed to steal usernames and passwords.
+            </p>
+
+            <p class="example">
+                Example:
+                Fake Facebook login page.
+            </p>
+
+            <p class="flags">
+                Red Flags:
+                Strange URL, missing HTTPS, poor design.
+            </p>
+
+        </div>
+
+        <!-- OTP SCAM -->
+
+        <div class="card">
+
+            <h2>🔐 OTP Scam</h2>
+
+            <p>
+                Attackers trick users into revealing verification codes.
+            </p>
+
+            <p class="example">
+                Example:
+                "Send your OTP to keep your WhatsApp active."
+            </p>
+
+            <p class="flags">
+                Red Flags:
+                Requests for verification codes.
+            </p>
+
+        </div>
+
+        <!-- QR PHISHING -->
+
+        <div class="card">
+
+            <h2>📱 QR Phishing</h2>
+
+            <p>
+                Fake QR codes redirect victims to malicious websites.
+            </p>
+
+            <p class="example">
+                Example:
+                Fake payment QR code.
+            </p>
+
+            <p class="flags">
+                Red Flags:
+                Unknown QR source, suspicious payment requests.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            Cybersecurity Awareness Project
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

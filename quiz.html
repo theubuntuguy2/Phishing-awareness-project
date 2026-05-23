@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Phishing Awareness Quiz</title>
+
+    <style>
+
+        body{
+            background:#0f172a;
+            font-family:Arial, sans-serif;
+            color:white;
+            padding:20px;
+        }
+
+        h1{
+            text-align:center;
+            color:#38bdf8;
+            margin-bottom:40px;
+        }
+
+        .quiz-box{
+            background:#1e293b;
+            border:3px solid #38bdf8;
+            border-radius:15px;
+            padding:20px;
+            margin-bottom:30px;
+            box-shadow:0px 0px 15px rgba(56,189,248,0.5);
+        }
+
+        .question{
+            font-size:20px;
+            margin-bottom:15px;
+            color:#f8fafc;
+        }
+
+        .hint-btn{
+            background:#facc15;
+            color:black;
+            border:none;
+            padding:10px 15px;
+            border-radius:10px;
+            cursor:pointer;
+            font-weight:bold;
+            margin-bottom:15px;
+        }
+
+        .answer-btn{
+            background:#38bdf8;
+            color:white;
+            border:none;
+            padding:12px 18px;
+            border-radius:10px;
+            cursor:pointer;
+            margin:10px;
+            font-weight:bold;
+        }
+
+        .answer-btn:hover{
+            background:#0ea5e9;
+        }
+
+        .home-btn{
+            display:inline-block;
+            background:#22c55e;
+            color:white;
+            padding:15px 20px;
+            text-decoration:none;
+            border-radius:10px;
+            font-weight:bold;
+            margin-top:30px;
+        }
+
+        .home-btn:hover{
+            background:#16a34a;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>🛡️ Phishing Awareness Quiz</h1>
+
+    <!-- QUESTION 1 -->
+
+    <div class="quiz-box">
+
+        <div class="question">
+            Question 1:<br><br>
+            A WhatsApp message says:
+            "Congratulations! You won free mobile data.
+            Click here now to claim it."
+        </div>
+
+        <button class="hint-btn"
+        onclick="alert('💡 Hint: Be careful with offers that sound too good to be true.')">
+        💡 Show Hint
+        </button>
+
+        <br>
+
+        <button class="answer-btn"
+        onclick="alert('✅ Correct! This is a WhatsApp phishing scam.')">
+        Phishing
+        </button>
+
+        <button class="answer-btn"
+        onclick="alert('❌ Wrong answer.')">
+        Legitimate
+        </button>
+
+    </div>
+
+    <!-- QUESTION 2 -->
+
+    <div class="quiz-box">
+
+        <div class="question">
+            Question 2:<br><br>
+            An unknown WhatsApp number asks for your OTP verification code urgently.
+        </div>
+
+        <button class="hint-btn"
+        onclick="alert('💡 Hint: OTP codes should never be shared.')">
+        💡 Show Hint
+        </button>
+
+        <br>
+
+        <button class="answer-btn"
+        onclick="alert('✅ Correct! Attackers use this to hijack accounts.')">
+        Phishing
+        </button>
+
+        <button class="answer-btn"
+        onclick="alert('❌ Wrong answer.')">
+        Safe
+        </button>
+
+    </div>
+
+    <!-- QUESTION 3 -->
+
+    <div class="quiz-box">
+
+        <div class="question">
+            Question 3:<br><br>
+            A friend sends:
+            "Is this your video?"
+            with a suspicious link.
+        </div>
+
+        <button class="hint-btn"
+        onclick="alert('💡 Hint: Compromised accounts often spread malicious links.')">
+        💡 Show Hint
+        </button>
+
+        <br>
+
+        <button class="answer-btn"
+        onclick="alert('✅ Correct! This is suspicious.')">
+        Phishing
+        </button>
+
+        <button class="answer-btn"
+        onclick="alert('❌ Wrong answer.')">
+        Completely Safe
+        </button>
+
+    </div>
+
+    <!-- QUESTION 4 -->
+
+    <div class="quiz-box">
+
+        <div class="question">
+            Question 4:<br><br>
+            A WhatsApp business account asks for your ATM PIN
+            to process a refund.
+        </div>
+
+        <button class="hint-btn"
+        onclick="alert('💡 Hint: Real companies never ask for ATM PINs.')">
+        💡 Show Hint
+        </button>
+
+        <br>
+
+        <button class="answer-btn"
+        onclick="alert('✅ Correct! This is phishing.')">
+        Scam
+        </button>
+
+        <button class="answer-btn"
+        onclick="alert('❌ Wrong answer.')">
+        Legitimate
+        </button>
+
+    </div>
+
+    <!-- QUESTION 5 -->
+
+    <div class="quiz-box">
+
+        <div class="question">
+            Question 5:<br><br>
+            You receive a WhatsApp message saying:
+            "Vote for my child in this competition"
+            with a strange login link.
+        </div>
+
+        <button class="hint-btn"
+        onclick="alert('💡 Hint: Attackers disguise phishing links as voting pages.')">
+        💡 Show Hint
+        </button>
+
+        <br>
+
+        <button class="answer-btn"
+        onclick="alert('✅ Correct! This is a popular phishing tactic.')">
+        Phishing
+        </button>
+
+        <button class="answer-btn"
+        onclick="alert('❌ Wrong answer.')">
+        Safe
+        </button>
+
+    </div>
+
+    <!-- QUESTION 6 -->
+
+    <div class="quiz-box">
+
+        <div class="question">
+            Question 6:<br><br>
+            A WhatsApp message says:
+            "Your WhatsApp account will be deleted in 24 hours unless you verify now."
+        </div>
+
+        <button class="hint-btn"
+        onclick="alert('💡 Hint: Attackers create fear and urgency.')">
+        💡 Show Hint
+        </button>
+
+        <br>
+
+        <button class="answer-btn"
+        onclick="alert('✅ Correct! This is phishing.')">
+        Phishing
+        </button>
+
+        <button class="answer-btn"
+        onclick="alert('❌ Wrong answer.')">
+        Legitimate
+        </button>
+
+    </div>
+
+    <!-- QUESTION 7 -->
+
+    <div class="quiz-box">
+
+        <div class="question">
+            Question 7:<br><br>
+            Someone claims to be WhatsApp support
+            and asks you to confirm your password.
+        </div>
+
+        <button class="hint-btn"
+        onclick="alert('💡 Hint: WhatsApp never asks for passwords in chats.')">
+        💡 Show Hint
+        </button>
+
+        <br>
+
+        <button class="answer-btn"
+        onclick="alert('✅ Correct! This is fake support phishing.')">
+        Scam
+        </button>
+
+        <button class="answer-btn"
+        onclick="alert('❌ Wrong answer.')">
+        Real Support
+        </button>
+
+    </div>
+    <!-- QUESTION 8 -->
+
+<div class="quiz-box">
+
+    <div class="question">
+        Question 8:<br><br>
+        A WhatsApp message says:
+        "Tap this link to upgrade your WhatsApp to Gold Version."
+    </div>
+
+    <button class="hint-btn"
+    onclick="alert('💡 Hint: Fake premium versions are common phishing tricks.')">
+    💡 Show Hint
+    </button>
+
+    <br>
+
+    <button class="answer-btn"
+    onclick="alert('✅ Correct! This is a fake upgrade scam.')">
+    Phishing
+    </button>
+
+    <button class="answer-btn"
+    onclick="alert('❌ Wrong answer.')">
+    Safe
+    </button>
+
+</div>
+
+<!-- QUESTION 9 -->
+
+<div class="quiz-box">
+
+    <div class="question">
+        Question 9:<br><br>
+        A stranger sends:
+        "I accidentally sent money to your account.
+        Please send it back quickly."
+    </div>
+
+    <button class="hint-btn"
+    onclick="alert('💡 Hint: Scammers often create fake emergencies.')">
+    💡 Show Hint
+    </button>
+
+    <br>
+
+    <button class="answer-btn"
+    onclick="alert('✅ Correct! Verify before responding.')">
+    Suspicious
+    </button>
+
+    <button class="answer-btn"
+    onclick="alert('❌ Wrong answer.')">
+    Legitimate
+    </button>
+
+</div>
+
+<!-- QUESTION 10 -->
+
+<div class="quiz-box">
+
+    <div class="question">
+        Question 10:<br><br>
+        A WhatsApp message says:
+        "Your account has been reported.
+        Verify now to avoid suspension."
+    </div>
+
+    <button class="hint-btn"
+    onclick="alert('💡 Hint: Attackers use fear to manipulate victims.')">
+    💡 Show Hint
+    </button>
+
+    <br>
+
+    <button class="answer-btn"
+    onclick="alert('✅ Correct! This is phishing.')">
+    Phishing
+    </button>
+
+    <button class="answer-btn"
+    onclick="alert('❌ Wrong answer.')">
+    Real Warning
+    </button>
+
+</div>
+
+<!-- QUESTION 11 -->
+
+<div class="quiz-box">
+
+    <div class="question">
+        Question 11:<br><br>
+        A message says:
+        "Click here to see who viewed your WhatsApp profile."
+    </div>
+
+    <button class="hint-btn"
+    onclick="alert('💡 Hint: WhatsApp does not officially provide this feature.')">
+    💡 Show Hint
+    </button>
+
+    <br>
+
+    <button class="answer-btn"
+    onclick="alert('✅ Correct! This is usually phishing.')">
+    Scam
+    </button>
+
+    <button class="answer-btn"
+    onclick="alert('❌ Wrong answer.')">
+    Real Feature
+    </button>
+
+</div>
+
+<!-- QUESTION 12 -->
+
+<div class="quiz-box">
+
+    <div class="question">
+        Question 12:<br><br>
+        Someone sends a WhatsApp APK file claiming:
+        "Install this to get free internet forever."
+    </div>
+
+    <button class="hint-btn"
+    onclick="alert('💡 Hint: Random APK files can contain malware.')">
+    💡 Show Hint
+    </button>
+
+    <br>
+
+    <button class="answer-btn"
+    onclick="alert('✅ Correct! This is dangerous.')">
+    Malware Risk
+    </button>
+
+    <button class="answer-btn"
+    onclick="alert('❌ Wrong answer.')">
+    Safe App
+    </button>
+
+</div>
+
+<!-- QUESTION 13 -->
+
+<div class="quiz-box">
+
+    <div class="question">
+        Question 13:<br><br>
+        A WhatsApp message says:
+        "Your phone is infected.
+        Download this cleaner app immediately."
+    </div>
+
+    <button class="hint-btn"
+    onclick="alert('💡 Hint: Fear-based messages are common scam tactics.')">
+    💡 Show Hint
+    </button>
+
+    <br>
+
+    <button class="answer-btn"
+    onclick="alert('✅ Correct! This is likely phishing or malware.')">
+    Dangerous
+    </button>
+
+    <button class="answer-btn"
+    onclick="alert('❌ Wrong answer.')">
+    Helpful Message
+    </button>
+
+</div>
+
+<!-- QUESTION 14 -->
+
+<div class="quiz-box">
+
+    <div class="question">
+        Question 14:<br><br>
+        A message from a fake celebrity account asks you
+        to donate money to receive VIP rewards.
+    </div>
+
+    <button class="hint-btn"
+    onclick="alert('💡 Hint: Verify celebrity accounts carefully.')">
+    💡 Show Hint
+    </button>
+
+    <br>
+
+    <button class="answer-btn"
+    onclick="alert('✅ Correct! Fake celebrity scams are common.')">
+    Scam
+    </button>
+
+    <button class="answer-btn"
+    onclick="alert('❌ Wrong answer.')">
+    Legitimate
+    </button>
+
+</div>
+
+<!-- QUESTION 15 -->
+
+<div class="quiz-box">
+
+    <div class="question">
+        Question 15:<br><br>
+        A WhatsApp message says:
+        "Forward this message to 20 people or your account will expire."
+    </div>
+
+    <button class="hint-btn"
+    onclick="alert('💡 Hint: Chain messages are classic social engineering tactics.')">
+    💡 Show Hint
+    </button>
+
+    <br>
+
+    <button class="answer-btn"
+    onclick="alert('✅ Correct! This is fake and manipulative.')">
+    Fake Message
+    </button>
+
+    <button class="answer-btn"
+    onclick="alert('❌ Wrong answer.')">
+    Official WhatsApp Notice
+    </button>
+
+</div>
+
+    <a class="home-btn" href="index.html">
+        ⬅ Back Home
+    </a>
+
+</body>
+
+</html>
+
+  

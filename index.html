@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Phishing Awareness Website</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+            background:#0f172a;
+            color:white;
+        }
+
+        /* NAVIGATION */
+
+        nav{
+            background:#020617;
+            padding:20px;
+            text-align:center;
+            position:sticky;
+            top:0;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:20px;
+            font-weight:bold;
+            font-size:18px;
+        }
+
+        nav a:hover{
+            color:#38bdf8;
+        }
+
+        /* HERO SECTION */
+
+        .hero{
+            text-align:center;
+            padding:80px 20px;
+            background:linear-gradient(to right,#0f172a,#1e293b);
+        }
+
+        .hero h1{
+            font-size:50px;
+            color:#38bdf8;
+        }
+
+        .hero p{
+            font-size:22px;
+            max-width:700px;
+            margin:auto;
+            line-height:1.7;
+        }
+
+        .hero-btn{
+            display:inline-block;
+            margin-top:30px;
+            background:#38bdf8;
+            color:white;
+            padding:15px 25px;
+            text-decoration:none;
+            border-radius:10px;
+            font-weight:bold;
+            font-size:18px;
+        }
+
+        .hero-btn:hover{
+            background:#0ea5e9;
+        }
+
+        /* ABOUT SECTION */
+
+        .section{
+            padding:60px 20px;
+            text-align:center;
+        }
+
+        .section h2{
+            color:#38bdf8;
+            margin-bottom:20px;
+            font-size:35px;
+        }
+
+        .section p{
+            max-width:800px;
+            margin:auto;
+            line-height:1.8;
+            font-size:18px;
+        }
+
+        /* CARDS */
+
+        .card-container{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:25px;
+            margin-top:40px;
+        }
+
+        .card{
+            background:#1e293b;
+            border:2px solid #38bdf8;
+            border-radius:15px;
+            width:280px;
+            padding:25px;
+            box-shadow:0px 0px 15px rgba(56,189,248,0.4);
+        }
+
+        .card h3{
+            color:#facc15;
+        }
+
+        .card p{
+            font-size:16px;
+            line-height:1.6;
+        }
+
+        /* WARNING SECTION */
+
+        .warning{
+            background:#7f1d1d;
+            padding:50px 20px;
+            text-align:center;
+        }
+
+        .warning h2{
+            color:#fca5a5;
+            font-size:35px;
+        }
+
+        .warning p{
+            max-width:800px;
+            margin:auto;
+            font-size:18px;
+            line-height:1.8;
+        }
+
+        /* FOOTER */
+
+        footer{
+            background:#020617;
+            text-align:center;
+            padding:25px;
+            margin-top:40px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="example.html">Examples</a>
+
+        <a href="quiz.html">Quiz</a>
+
+        <a href="tips.html">Tips</a>
+
+    </nav>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <h1>🛡️ Phishing Awareness Project</h1>
+
+        <p>
+            Learn how cybercriminals use phishing attacks to trick people
+            into revealing passwords, bank details, and sensitive information.
+            Stay informed. Stay protected.
+        </p>
+
+        <a class="hero-btn" href="quiz.html">
+            🚀 Start Quiz
+        </a>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+
+    <section class="section">
+
+        <h2>What is Phishing?</h2>
+
+        <p>
+            Phishing is a type of cyberattack where attackers pretend to be
+            trusted organizations or people in order to steal information.
+            These attacks often happen through emails, WhatsApp messages,
+            fake login pages, and SMS scams.
+        </p>
+
+    </section>
+
+    <!-- CARD SECTION -->
+
+    <section class="section">
+
+        <h2>Common Phishing Techniques</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+
+                <h3>📧 Email Phishing</h3>
+
+                <p>
+                    Fake emails pretending to be banks, schools,
+                    or companies asking for sensitive information.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>💬 WhatsApp Scams</h3>
+
+                <p>
+                    Attackers send fake giveaway links,
+                    urgent alerts, and fake support messages.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>🌐 Fake Websites</h3>
+
+                <p>
+                    Cybercriminals create fake login pages
+                    to steal usernames and passwords.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- WARNING SECTION -->
+
+    <section class="warning">
+
+        <h2>⚠️ Why Awareness Matters</h2>
+
+        <p>
+            Millions of people lose money and personal information every year
+            due to phishing attacks. Learning how to identify suspicious links,
+            fake websites, and scam messages is one of the best ways to stay safe online.
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            Created as a Cybersecurity Awareness Project
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
